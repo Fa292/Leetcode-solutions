@@ -19,5 +19,5 @@ def findMin(self, nums: list[int]) -> int:
 
 ## Complexities
 - Time complexity: O(logn)
-- Space complexity: O(1)
+- Space complexity: O(logn)
 <img width="1440" height="725" alt="image" src="https://github.com/user-attachments/assets/6a380f83-bb37-4944-a79e-b1ad4e8b3ec8" />
